@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+
+        android:hint="Enter 6 - Digit Pincode "
+
+        android:inputType="number"
+      android:maxLength="6"
+        android:layout_gravity="center"
+        android:id="@+id/edpinc"
+        android:layout_marginTop="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:backgroundTint="#4CAF50"
+        android:text="Check Pincode  "
+        android:id="@+id/btnap"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtcir"
+        android:layout_gravity="center"
+        android:hint="Your Circle"
+        />
+    <TextView
+    android:layout_width="wrap_content"
+        android:layout_marginTop="10dp"
+    android:layout_height="wrap_content"
+    android:id="@+id/txtdis"
+    android:layout_gravity="center"
+    android:hint="Your District"
+    />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtstate"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:hint="Your State"
+        /><TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:id="@+id/txtcoun"
+    android:layout_gravity="center"
+    android:hint="Your Country"
+    />
+</LinearLayout>
